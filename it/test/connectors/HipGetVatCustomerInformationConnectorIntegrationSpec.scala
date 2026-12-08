@@ -33,7 +33,7 @@ class HipGetVatCustomerInformationConnectorIntegrationSpec
 
   private lazy val connector = app.injector.instanceOf[HipGetVatCustomerInformationConnector]
   private val vrn            = "123456789"
-  private val url            = s"/etmp/RestAdapter/vat/subscription/vrn/$vrn"
+  private val url            = s"/etmp/RESTAdapter/vat/subscription/vrn/$vrn"
 
   override def beforeAll(): Unit =
     startMockServer()

@@ -54,7 +54,7 @@ class HipGetVatCustomerInformationConnector @Inject() (
 
   def getVatCustomerInformation(vrn: String): EitherT[Future, ResponseError, VatCustomerInformation] = EitherT {
 
-    val vatUrl: URL = url"$baseUrl/etmp/RestAdapter/vat/subscription/vrn/$vrn"
+    val vatUrl: URL = url"$baseUrl/etmp/RESTAdapter/vat/subscription/vrn/$vrn"
 
     logger.info(s"[$serviceName][Connector] GET url: $vatUrl")
 
