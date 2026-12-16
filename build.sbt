@@ -39,6 +39,8 @@ Test / javaOptions += "-Dlogger.resource=logback-test.xml"
 
 libraryDependencies ++= AppDependencies.compile ++ AppDependencies.test
 
+dependencyOverrides ++= AppDependencies.overrides
+
 lazy val it = project
   .enablePlugins(PlayScala)
   .dependsOn(microservice % "test->test") // the "test->test" allows reusing test code and test dependencies
