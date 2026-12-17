@@ -23,7 +23,6 @@ object AppDependencies {
     "org.playframework"      %% "play-test"                          % PlayVersion.current,
     "org.scalatestplus.play" %% "scalatestplus-play"                 % "7.0.2",
     "uk.gov.hmrc.mongo"      %% s"hmrc-mongo-test-play-$playVersion" % mongoDbVersion,
-    "org.scalatestplus"      %% "mockito-4-11"                       % "3.2.18.0",
     "uk.gov.hmrc"            %% s"bootstrap-test-play-$playVersion"  % bootstrapVersion
   ).map(_ % Test)
 
